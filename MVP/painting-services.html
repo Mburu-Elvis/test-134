@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kioo Chetu</title>
+      <link rel="stylesheet" href="index.css">
+        <link rel="stylesheet" href="css/painting-services.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  </head>
+<body>
+
+  <div class="musa-quote">
+  <a href="painting-services-quote.html">
+    <img src="images/musa-quote.svg" alt="Musa - Painting Assistant">
+    <span>Painting Quote</span>
+  </a>
+</div>
+  <header class="top-bar">
+
+  <div class="welcome-banner">
+  
+  <div class="avatar-box">
+    <img id="avatar" src="images/Musa.svg" class="avatar active">
+    <img id="logo" src="images/logo.svg" class="logo">
+  </div>
+
+  <div class="welcome-text">
+    <h3 id= "welcomeTitle">Welcome to Kioo Chetu 👋</h3>
+    <p id= "welcomeMessage">Search for any glass or aluminium solution</p>
+  </div>
+
+</div>
+ <!--search bar -->
+    <div class="top-controls">
+    <div class="search-container">
+<input type="text" id="searchInput" placeholder="Search Kioo">
+<button onclick="handleSearch()">Search</button>
+
+<ul id="searchResults" class="dropdown-results"></ul>    
+</div> 
+    <!--login and signup buttons -->
+     <div class= "auth-buttons">
+      <a href="login.html" class="login-btn">Login</a> 
+      <a href="signup.html" class="signup-btn">Sign Up</a>  
+     </div>
+     </div>
+
+
+</header>
+   <!--navigation menu -->
+    <nav class="nav">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+
+        <li class="dropdown">
+                 <a href="#">Our Product ▾</a>
+        
+                 <ul class="dropdown-menu">
+                      <li><a href="clear-glass.html">Clear Glass</a></li>
+                      <li><a href="one-way-glass.html">One-Way Glass</a></li>
+                      <li><a href="laminated-glass.html">Laminated Glass</a></li>
+                      <li><a href="tempered-glass.html">Tempered Glass</a></li>
+                      <li><a href="tinted-glass.html">Tinted Glass</a></li>
+                      <li ><a href="Privacy & Pattern Glass.html">Privacy & Pattern Glass</a></li>
+                      <li><a href="energy-efficient-glass.html">Energy Efficient Glass</a></li>
+                    </ul>
+                </li>
+                 <li class="dropdown">
+                <a href="#">Glass Related Products ▾</a>
+                <ul class="dropdown-menu">
+                    <li><a href="aluminium.html">Aluminium</a></li> 
+                    <li><a href="silicone-acrylic.html">Silicone & Acrylic</a></li>
+                    <li><a href="accessories.html">Accessories</a></li>
+                    <li><a href="custom-solutions.html">Custom Solutions</a></li>
+                </ul>
+            </li>
+             <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+      </ul>
+          </nav>
+
+<section class="painting-services">
+
+  <div class="container">
+
+    <h1>Interior & Exterior Painting Services</h1>
+
+    <p>
+      At Kioo Chetu, we deliver high-quality interior and exterior painting solutions
+      through strong partnerships with leading paint manufacturing companies and a team
+      of highly skilled, experienced painters.
+    </p>
+
+    <h2>Our Commitment to Quality Finishes</h2>
+
+    <p>
+      We ensure every project achieves a durable, smooth, and visually appealing finish.
+      By working closely with top paint manufacturers, we use premium-grade paints that
+      guarantee long-lasting color, weather resistance, and surface protection.
+    </p>
+
+    <ul>
+      <li>Premium-quality paints from trusted manufacturing partners</li>
+      <li>Highly trained and experienced professional painters</li>
+      <li>Surface preparation and priming for long-lasting results</li>
+      <li>Weather-resistant exterior coating systems</li>
+      <li>Modern interior decorative finishes</li>
+    </ul>
+
+    <h2>Our Painting Services</h2>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <h3>Interior Painting</h3>
+        <p>
+          We transform interior spaces with smooth finishes, color consultation,
+          and precise application for homes, offices, and commercial buildings.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>Exterior Painting</h3>
+        <p>
+          Durable exterior coatings designed to withstand harsh weather conditions
+          while maintaining a fresh and professional look.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>Decorative Finishes</h3>
+        <p>
+          Custom textures, feature walls, and modern decorative painting styles
+          that enhance aesthetics and interior design.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>Surface Preparation</h3>
+        <p>
+          Proper cleaning, sanding, filling, and priming to ensure perfect adhesion
+          and long-lasting paint performance.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>Commercial Painting</h3>
+        <p>
+          Large-scale painting solutions for offices, warehouses, and industrial
+          buildings with minimal disruption to operations.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>Consultation & Color Selection</h3>
+        <p>
+          Expert guidance on color combinations and finishes to match your vision
+          and architectural design.
+        </p>
+      </div>
+
+    </div>
+
+    <h2>Our Partners</h2>
+
+    <p>
+      We collaborate with leading paint manufacturing companies to ensure quality,
+      consistency, and innovation in every project we deliver. Our expert painters
+      are trained to apply industry best practices for superior results.
+    </p>
+
+  </div>
+
+</section>
+
+ <!--footer-->
+                <footer class="footer">
+<div class="footer-container">
+  <div class=" footer-left">
+        
+          <!--Company Information-->
+         <div class="footer-section footer-logo">
+           <img src="images/logo2.svg" alt="Kioo Chetu Logo">
+          <p>For glass solutions that bring your vision to life.</p>
+        </div>
+
+          <!--Quick Links-->
+         <div class="footer-section quick-links">
+            <h4>Quick Links</h4>
+        
+             <a href="index.html">Home</a>
+             <a href="services.html">Services</a>
+             <a href="contact.html">Contact</a>
+         </div>
+  </div>
+      <!-- Glass Categories -->
+
+         <div class="footer-section glass-categories">
+
+    <h3>Glass Categories</h3>
+
+    <ul>
+        <li><a href="Standard & Decorative Glass.html">Standard & Decorative Glass</a></li>
+        <li><a href="safety-glass.html">Safety & Security Glass</a></li>
+        <li><a href="energy-efficient-glass.html">Energy Efficient Glass</a></li>
+        <li><a href="smart-glass.html">Smart & Specialty Glass</a></li>
+    </ul>
+         </div>
+
+
+         <!--Social Media Links-->
+         <div class="footer-section-center"> 
+          <h4>Follow Us</h4>
+          <div class="social-links">
+           
+             <a href="https://www.facebook.com/profile.php?id=61589662622076Facebook" target="_blank">
+             <i class="fab fa-facebook-f"></i>Facebook
+             </a>
+             <a href="https://twitter.com/kioochetu" target="_blank">
+              <i class="fab fa-twitter"></i>Twitter
+             </a>
+             <a href="https://www.instagram.com/kioo_chetu/" target="_blank">
+              <i class="fab fa-instagram"></i>Instagram
+             </a>
+             <a href="https://www.tiktok.com/@kioochetu" target="_blank">
+              <i class="fab fa-tiktok"></i>TikTok
+             </a>  
+             <a href="https://www.youtube.com/@kioochetuglasskenya" target="_blank">
+              <i class="fab fa-youtube"></i>YouTube
+             </a>
+             <a href="https://www.linkedin.com/company/kioo-chetu/" target="_blank">
+              <i class="fab fa-linkedin-in"></i>LinkedIn
+             </a>
+          
+         </div>
+         </div>
+<!--Contact Information-->
+       <div class="footer-section contact-info">
+  <h4>Contact Us</h4>
+
+  <p>
+    <a href="tel:+254758631807">
+      <i class="fas fa-phone"></i> +254 758631807
+    </a>
+  </p>
+
+
+  <p>
+    <a href="https://wa.me/254758631807" target="_blank">
+      <i class="fab fa-whatsapp"></i> WhatsApp Us
+    </a>
+  </p>
+<p>
+  <i class="fas fa-envelope"></i>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=kioochetu9330@gmail.com" target="_blank">
+  kioochetu9330@gmail.com
+</a>
+</p>
+
+<p>
+  <i class="fas fa-map-marker-alt"></i>
+  Address: <a href="https://www.google.com/maps/search/?q=Nairobi,+Kenya" target="_blank">Nairobi, Kenya</a>
+</p>
+          </div>
+</div>
+
+<div class="working-hours-section">
+
+  <button class="dropdown-btn" id="hoursBtn">
+    <i class="fas fa-chevron-down"></i>
+  </button>
+
+  <!-- EVERYTHING INSIDE DROPDOWN -->
+  <div class="hours-content" id="hoursContent">
+
+    <!--left column-->
+      <div class="working-hours">
+
+
+    <h4>Working Hours</h4>
+    <p>Monday - Friday: 8:00 AM - 5:00 PM</p>
+    <p>Saturday: 9:00 AM - 4:00 PM</p>
+    <p>Sunday: Closed</p>
+</div>
+
+<!--center column-->
+    <div class="footer-section construction-services">
+      <h4>Construction Services</h4>
+
+      <a href="sustainable-construction.html">Sustainable Construction</a>
+      <a href="painting-services.html">Interior & Exterior Painting</a>
+      <a href="container-construction.html">Container Construction</a>      <a href="renovation-services.html">Renovation & Fit-Outs</a>
+      <a href="consultancy.html">Construction Consultancy</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- footer bottom stays outside -->
+<div class="footer-bottom">
+  <p>&copy; 2024 Kioo Chetu. All rights reserved.</p>
+  <div class="footer-bottom-links">
+    <a href="pages/privacy-policy.html">Privacy Policy</a>
+    <a href="pages/terms-of-service.html">Terms of Service</a>
+  </div>
+</div>
+
+</footer>
+</body>
+<script src="index.js"></script>
+</html>   

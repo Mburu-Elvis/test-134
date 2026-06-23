@@ -1,0 +1,185 @@
+/* Container */
+.glass-box {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    font-family: comfortaa;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Headings */
+.glass-box h1 {
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #036227; /* Neutral headline */
+}
+
+.glass-box h2 {
+    font-size: 1.8rem;
+    margin: 40px 0 20px;
+    color: #333;
+    border-left: 4px solid #00a86b; /* Subtle green accent only */
+    padding-left: 10px;
+}
+
+.glass-box h3 {
+    font-size: 1.3rem;
+    margin: 15px 0 10px;
+    color: #333; /* Neutral subheadings */
+}
+
+/* Paragraphs */
+.glass-box p {
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+/* Design Grid */
+.design-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.design-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.design-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.design-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+/* Application Card */
+.application-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #fafafa;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+.application-card img {
+    width: 40%;
+    border-radius: 6px;
+}
+
+.application-card div {
+    flex: 1;
+}
+
+/* Benefits List */
+.glass-box ul {
+    list-style: disc inside;
+    margin: 20px 0;
+    padding-left: 20px;
+}
+
+.glass-box ul li {
+    margin-bottom: 10px;
+    font-size: 1rem;
+    color: #444; /* Neutral text */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .application-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .application-card img {
+        width: 100%;
+    }
+}
+
+
+/* =========================
+   get quote
+========================= */
+
+/* =========================
+   MUSA FLOATING BUTTON
+   KIOO CHETU BRAND
+   WHITE • BLACK • GREEN
+========================= */
+
+.musa-quote {
+    position: fixed;
+    right: 0;
+    bottom: 30px;
+    z-index: 9999;
+}
+
+/* main link container */
+.musa-quote a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+/* avatar */
+.musa-quote img {
+    width: 78px;
+    height: 78px;
+    border-radius: 50%;
+
+    background: #ffffff;
+    border: 3px solid #ffffff;
+
+    box-shadow: -6px 6px 20px rgba(0,0,0,0.2);
+
+    transform: translateX(10px);
+    transition: 0.3s ease;
+}
+
+/* text bubble */
+.musa-quote span {
+    background: #000000;   /* black */
+    color: #ffffff;
+
+    font-family: 'Comfortaa', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+
+    padding: 10px 14px;
+    border-radius: 18px;
+
+    white-space: nowrap;
+
+    border-left: 4px solid #16a34a; /* green accent */
+
+    opacity: 0;
+    transform: translateX(8px);
+
+    transition: 0.3s ease;
+}
+
+/* hover effect */
+.musa-quote:hover span {
+    opacity: 1;
+    transform: translateX(-5px);
+}
+
+.musa-quote:hover img {
+    transform: translateX(10px) translateY(-4px);
+}
+

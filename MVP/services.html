@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kioo Chetu</title>
+      <link rel="stylesheet" href="index.css">
+         <link rel="stylesheet" href="css/services.css">   
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  </head>
+<body>
+
+  <div class="musa-quote">
+  <a href="glass-installation-quote.html">
+    <img src="images/musa-quote.svg" alt="Musa - Glass Installation">
+    <span>Glass Installation Quote</span>
+  </a>
+</div>
+  <header class="top-bar">
+
+  <div class="welcome-banner">
+  
+  <div class="avatar-box">
+    <img id="avatar" src="images/Musa.svg" class="avatar active">
+    <img id="logo" src="images/logo.svg" class="logo">
+  </div>
+
+  <div class="welcome-text">
+    <h3 id= "welcomeTitle">Welcome to Kioo Chetu 👋</h3>
+    <p id= "welcomeMessage">Search for any glass or aluminium solution</p>
+  </div>
+
+</div>
+ <!--search bar -->
+    <div class="top-controls">
+    <div class="search-container">
+<input type="text" id="searchInput" placeholder="Search Kioo">
+<button onclick="handleSearch()">Search</button>
+
+<ul id="searchResults" class="dropdown-results"></ul>    
+</div> 
+    <!--login and signup buttons -->
+     <div class= "auth-buttons">
+      <a href="login.html" class="login-btn">Login</a> 
+      <a href="signup.html" class="signup-btn">Sign Up</a>  
+     </div>
+     </div>
+
+</header>
+   <!--navigation menu -->
+    <nav class="nav">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+
+        <li class="dropdown">
+                 <a href="#">Our Product ▾</a>
+        
+                 <ul class="dropdown-menu">
+                      <li><a href="clear-glass.html">Clear Glass</a></li>
+                      <li><a href="one-way-glass.html">One-Way Glass</a></li>
+                      <li><a href="laminated-glass.html">Laminated Glass</a></li>
+                      <li><a href="tempered-glass.html">Tempered Glass</a></li>
+                      <li><a href="tinted-glass.html">Tinted Glass</a></li>
+                      <li ><a href="Privacy & Pattern Glass.html">Privacy & Pattern Glass</a></li>
+                      <li><a href="energy-efficient-glass.html">Energy Efficient Glass</a></li>
+                    </ul>
+                </li>
+                 <li class="dropdown">
+                <a href="#">Glass Related Products ▾</a>
+                <ul class="dropdown-menu">
+                    <li><a href="aluminium.html">Aluminium</a></li> 
+                    <li><a href="silicone-acrylic.html">Silicone & Acrylic</a></li>
+                    <li><a href="accessories.html">Accessories</a></li>
+                    <li><a href="custom-solutions.html">Custom Solutions</a></li>
+                </ul>
+            </li>
+             <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+      </ul>
+          </nav>
+        
+<section id="services">
+
+    <div class="services-header">
+
+        <h1>Our Services</h1>
+
+        <p>
+            We provide complete glass and aluminium solutions, from design and supply
+            to professional installation and finishing. Every project is executed with
+            precision, durability, and modern architectural standards.
+        </p>
+
+    </div>
+
+    <div class="services-grid">
+
+        <div class="service-card">
+            <img src="images/glass-installation.jpg" alt="Glass Installation">
+            <h3>Architectural Glass Installation</h3>
+            <p>
+                Precision installation of float, tempered, laminated, and decorative glass
+                for residential, commercial, and high-end architectural projects.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <img src="images/casement-windows.jpg" alt="Aluminium Installation">
+            <h3>Aluminium Fabrication & Installation</h3>
+            <p>
+                Custom aluminium windows, doors, partitions, curtain walls, and shopfront systems
+                engineered for strength, style, and long-term performance.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <img src="images/shower-cubicles1.jpg" alt="Shower Cubicles">
+            <h3>Modern Shower Cubicles</h3>
+            <p>
+                Elegant frameless and framed shower cubicles designed to transform bathrooms
+                into clean, functional, and modern spaces.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <img src="images/office-partitions.jpg" alt="Office Partitions">
+            <h3>Office Glass Partitions</h3>
+            <p>
+                Smart workspace partition systems that improve lighting, privacy,
+                and productivity while maintaining a modern office aesthetic.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <img src="images/shopfronts.jpg" alt="Shopfronts">
+            <h3>Commercial Shopfront Systems</h3>
+            <p>
+                High-visibility, durable shopfront installations that enhance branding,
+                customer attraction, and commercial appeal.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <img src="images/balustrades.jpg" alt="Glass Balustrades">
+            <h3>Glass Balustrades & Railings</h3>
+            <p>
+                Safe and stylish glass balustrades for staircases, balconies, and terraces,
+                combining security with contemporary elegance.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <img src="images/silicone-application.jpg" alt="Glazing and Sealing">
+            <h3>Glazing, Sealing & Waterproofing</h3>
+            <p>
+                Professional silicone sealing and waterproofing solutions that ensure
+                durability, weather resistance, and long-term structural performance.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <img src="images/curtain-wall-custom.jpg" alt="Custom Solutions">
+            <h3>Bespoke Glass & Aluminium Solutions</h3>
+            <p>
+                Fully customized designs tailored to your architectural vision,
+                combining functionality, aesthetics, and engineering precision.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Future Positioning & Industry Collaboration -->
+
+    <div class="services-vision">
+
+        <h2>Building the Future Through Innovation & Collaboration</h2>
+
+        <p>
+            Our commitment extends beyond exceptional glass and aluminium craftsmanship.
+            We actively embrace sustainable building principles, energy-efficient solutions,
+            and innovative construction approaches that shape the future of modern architecture.
+        </p>
+
+        <p>
+            Through strategic partnerships with architects, engineers, developers,
+            contractors, and other key industry stakeholders, we support transformative
+            projects including green buildings, modular developments, container structures,
+            and environmentally responsible construction solutions.
+        </p>
+
+        <p>
+            By combining technical expertise, innovative materials, and collaborative
+            partnerships, we aim to contribute to a more sustainable, efficient,
+            and forward-thinking built environment.
+        </p>
+
+    </div>
+
+</section>    
+<!--footer-->
+                <footer class="footer">
+<div class="footer-container">
+  <div class=" footer-left">
+        
+          <!--Company Information-->
+         <div class="footer-section footer-logo">
+           <img src="images/logo2.svg" alt="Kioo Chetu Logo">
+          <p>For glass solutions that bring your vision to life.</p>
+        </div>
+
+          <!--Quick Links-->
+         <div class="footer-section quick-links">
+            <h4>Quick Links</h4>
+        
+             <a href="index.html">Home</a>
+             <a href="services.html">Services</a>
+             <a href="contact.html">Contact</a>
+         </div>
+  </div>
+      <!-- Glass Categories -->
+
+         <div class="footer-section glass-categories">
+
+    <h3>Glass Categories</h3>
+
+    <ul>
+        <li><a href="Standard & Decorative Glass.html">Standard & Decorative Glass</a></li>
+        <li><a href="safety-glass.html">Safety & Security Glass</a></li>
+        <li><a href="energy-efficient-glass.html">Energy Efficient Glass</a></li>
+        <li><a href="smart-glass.html">Smart & Specialty Glass</a></li>
+    </ul>
+         </div>
+
+
+         <!--Social Media Links-->
+         <div class="footer-section-center"> 
+          <h4>Follow Us</h4>
+          <div class="social-links">
+           
+             <a href="https://www.facebook.com/profile.php?id=61589662622076Facebook" target="_blank">
+             <i class="fab fa-facebook-f"></i>Facebook
+             </a>
+             <a href="https://twitter.com/kioochetu" target="_blank">
+              <i class="fab fa-twitter"></i>Twitter
+             </a>
+             <a href="https://www.instagram.com/kioo_chetu/" target="_blank">
+              <i class="fab fa-instagram"></i>Instagram
+             </a>
+             <a href="https://www.tiktok.com/@kioochetu" target="_blank">
+              <i class="fab fa-tiktok"></i>TikTok
+             </a>  
+             <a href="https://www.youtube.com/@kioochetuglasskenya" target="_blank">
+              <i class="fab fa-youtube"></i>YouTube
+             </a>
+             <a href="https://www.linkedin.com/company/kioo-chetu/" target="_blank">
+              <i class="fab fa-linkedin-in"></i>LinkedIn
+             </a>
+          
+         </div>
+         </div>
+         
+<!--Contact Information-->
+       <div class="footer-section contact-info">
+  <h4>Contact Us</h4>
+
+  <p>
+    <a href="tel:+254758631807">
+      <i class="fas fa-phone"></i> +254 758631807
+    </a>
+  </p>
+
+
+  <p>
+    <a href="https://wa.me/254758631807" target="_blank">
+      <i class="fab fa-whatsapp"></i> WhatsApp Us
+    </a>
+  </p>
+<p>
+  <i class="fas fa-envelope"></i>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=kioochetu9330@gmail.com" target="_blank">
+  kioochetu9330@gmail.com
+</a>
+</p>
+
+<p>
+  <i class="fas fa-map-marker-alt"></i>
+  Address: <a href="https://www.google.com/maps/search/?q=Nairobi,+Kenya" target="_blank">Nairobi, Kenya</a>
+</p>
+</div>
+</div>
+
+<div class="working-hours-section">
+
+  <button class="dropdown-btn" id="hoursBtn">
+    <i class="fas fa-chevron-down"></i>
+  </button>
+
+  <!-- EVERYTHING INSIDE DROPDOWN -->
+  <div class="hours-content" id="hoursContent">
+
+    <!--left column-->
+      <div class="working-hours">
+
+
+    <h4>Working Hours</h4>
+    <p>Monday - Friday: 8:00 AM - 5:00 PM</p>
+    <p>Saturday: 9:00 AM - 4:00 PM</p>
+    <p>Sunday: Closed</p>
+</div>
+
+<!--center column-->
+    <div class="footer-section construction-services">
+      <h4>Construction Services</h4>
+
+      <a href="sustainable-construction.html">Sustainable Construction</a>
+      <a href="painting-services.html">Interior & Exterior Painting</a>
+      <a href="container-construction.html">Container Construction</a>      <a href="renovation-services.html">Renovation & Fit-Outs</a>
+      <a href="consultancy.html">Construction Consultancy</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- footer bottom stays outside -->
+<div class="footer-bottom">
+  <p>&copy; 2024 Kioo Chetu. All rights reserved.</p>
+  <div class="footer-bottom-links">
+    <a href="pages/privacy-policy.html">Privacy Policy</a>
+    <a href="pages/terms-of-service.html">Terms of Service</a>
+  </div>
+</div>
+
+</footer>
+</div>
+</body>
+<script src="index.js"></script>
+</html> 

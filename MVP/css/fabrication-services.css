@@ -1,0 +1,16 @@
+/* base shape */
+.site-bg .shape {
+    position: absolute;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* TOP LEFT - large circle */
+.site-bg .circle {
+    width: 250px;
+    height: 250px;
+    background: rgba(10, 143, 74, 0.085);
+    border-radius: 50%;
+    top: 120px;
+    left: -180px;
+}
